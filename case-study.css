@@ -1,0 +1,367 @@
+/* Shared case-study layout. Wording lives in each page; restyle this file
+   when the visual redesign happens. */
+
+:root {
+  --case-bg: #000000;
+  --case-text: #ffffff;
+  --case-text-muted: rgba(255, 255, 255, 0.78);
+  --case-text-soft: rgba(255, 255, 255, 0.7);
+  --case-section-gap: 88px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  background: var(--case-bg);
+  color: var(--case-text);
+  font-family: "Satoshi", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.case-page {
+  width: 100%;
+  background: var(--case-bg);
+}
+
+.case-shell {
+  width: min(1512px, 100%);
+  margin: 0 auto;
+  padding: 83px 48px 96px;
+}
+
+.case-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--case-text);
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 1;
+  width: fit-content;
+  transform: translateY(-4px);
+}
+
+.case-back__icon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.case-back__icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.case-title {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.case-kicker {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.case-eyebrow {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.case-description p,
+.case-pending {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--case-text-soft);
+}
+
+.case-description p + p {
+  margin-top: 16px;
+}
+
+.case-meta {
+  margin-top: 64px;
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 36px 72px;
+}
+
+.case-meta__item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 40px;
+  max-width: 100%;
+}
+
+.case-meta__item--wide {
+  max-width: 360px;
+}
+
+.case-meta__label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.case-meta__value {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.case-hero {
+  margin-top: 56px;
+  padding: 32px 0;
+}
+
+.case-hero__image {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 100%;
+  height: min(903px, 62vw);
+  background: #111111;
+}
+
+/* Empty stand-in stays in the hero slot, without a full-bleed stripe field.
+   Swap the placeholder for an img and the photo height above applies. */
+.case-hero__image:has(.media-placeholder) {
+  height: min(440px, 56vw);
+}
+
+.case-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: center;
+  padding: var(--case-section-gap) 0;
+}
+
+.case-block--flip .case-copy {
+  order: 2;
+}
+
+.case-block--flip .case-card {
+  order: 1;
+}
+
+.case-copy {
+  padding: 48px 64px;
+}
+
+.case-copy__title {
+  margin: 0 0 19px;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.case-copy__body p {
+  margin: 0;
+  color: var(--case-text-muted);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.case-copy__list {
+  margin: 0;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--case-text-muted);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.case-copy__list strong {
+  font-weight: 700;
+}
+
+.case-copy__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.case-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+.case-card--square {
+  position: relative;
+  width: 100%;
+  max-width: 696px;
+  aspect-ratio: 1 / 1;
+  justify-self: center;
+  background: #111111;
+}
+
+.case-outcome {
+  padding: var(--case-section-gap) 0 0;
+}
+
+.case-copy--outcome {
+  padding: 48px 64px;
+}
+
+@media (max-width: 1200px) {
+  :root {
+    --case-section-gap: 72px;
+  }
+
+  .case-shell {
+    padding: 64px 32px 72px;
+  }
+
+  .case-description p {
+    max-width: 980px;
+    line-height: 1.25;
+  }
+
+  .case-hero__image {
+    height: min(640px, 62vw);
+  }
+
+  .case-copy,
+  .case-copy--outcome {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --case-section-gap: 56px;
+  }
+
+  .case-shell {
+    padding: 56px 24px 56px;
+  }
+
+  .case-title {
+    font-size: clamp(32px, 5vw, 40px);
+  }
+
+  .case-meta {
+    margin-top: 28px;
+    gap: 28px 40px;
+  }
+
+  .case-hero {
+    margin-top: 36px;
+  }
+
+  .case-hero__image {
+    height: min(470px, 58vw);
+  }
+
+  .case-block {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+    padding: var(--case-section-gap) 0;
+  }
+
+  .case-block--flip .case-copy,
+  .case-block--flip .case-card {
+    order: 0;
+  }
+
+  .case-copy,
+  .case-copy--outcome {
+    padding: 8px 0;
+  }
+
+  .case-copy__title {
+    margin-bottom: 14px;
+  }
+
+  .case-copy__body p,
+  .case-copy__list {
+    line-height: 1.35;
+  }
+
+  .case-card--square {
+    max-width: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .case-shell {
+    padding: 48px 16px 48px;
+  }
+
+  .case-back {
+    transform: translateY(0);
+  }
+
+  .case-meta {
+    gap: 22px 28px;
+  }
+
+  .case-hero {
+    margin-top: 24px;
+    padding: 20px 0;
+  }
+
+  .case-hero__image,
+  .case-card {
+    border-radius: 12px;
+  }
+
+  .case-hero__image {
+    height: min(360px, 64vw);
+  }
+
+  .media-placeholder p {
+    font-size: 13px;
+  }
+}
