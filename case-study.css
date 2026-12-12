@@ -168,10 +168,41 @@ body {
   background: #111111;
 }
 
-/* Empty stand-in stays in the hero slot, without a full-bleed stripe field.
-   Swap the placeholder for an img and the photo height above applies. */
-.case-hero__image:has(.media-placeholder) {
-  height: min(440px, 56vw);
+.case-hero__mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: min(420px, 48vw);
+  border-radius: 15px;
+  background: #111111;
+}
+
+.case-hero__mark img {
+  width: min(148px, 24vw);
+  height: auto;
+  display: block;
+}
+
+.case-hero__mark p {
+  margin: 0;
+  font-family: "SF Mono", ui-monospace, Menlo, monospace;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.case-block--text {
+  display: block;
+}
+
+.case-block--text .case-copy {
+  max-width: 760px;
+  padding-left: 0;
+  padding-right: 0;
 }
 
 .case-block {
@@ -313,7 +344,8 @@ body {
 }
 
 .case-copy--outcome {
-  padding: 48px 64px;
+  max-width: 760px;
+  padding: 48px 0;
 }
 
 @media (max-width: 1200px) {
@@ -441,7 +473,8 @@ body {
     height: min(640px, 168vw);
   }
 
-  .media-placeholder p {
-    font-size: 13px;
+  .case-hero__mark {
+    min-height: 280px;
+    border-radius: 12px;
   }
 }
