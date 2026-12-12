@@ -246,6 +246,68 @@ body {
   background: #111111;
 }
 
+.case-hero__image--contain {
+  background: #1c1a20;
+}
+
+.case-hero__image img,
+.case-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.case-hero__image--contain img,
+.case-card--contain img {
+  object-fit: contain;
+}
+
+.case-card--contain {
+  background: #ffffff;
+}
+
+.case-meta__value a,
+.case-copy a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.case-block--with-gallery {
+  align-items: start;
+}
+
+.case-block--with-gallery .case-gallery {
+  grid-column: 1 / -1;
+}
+
+.case-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 8px;
+}
+
+.case-gallery__label {
+  margin: 0;
+}
+
+.case-gallery__row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.case-card--portrait {
+  position: relative;
+  width: min(306px, calc((100% - 48px) / 3));
+  aspect-ratio: 1284 / 2778;
+  background: #ffffff;
+  flex: 0 1 auto;
+}
+
 .case-outcome {
   padding: var(--case-section-gap) 0 0;
 }
@@ -332,6 +394,20 @@ body {
   .case-card--square {
     max-width: none;
   }
+
+  .case-hero__image--contain img {
+    object-fit: cover;
+    object-position: center 34%;
+  }
+
+  .case-gallery__row {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .case-card--portrait {
+    width: calc(50% - 8px);
+  }
 }
 
 @media (max-width: 680px) {
@@ -359,6 +435,10 @@ body {
 
   .case-hero__image {
     height: min(360px, 64vw);
+  }
+
+  .case-hero__image--contain {
+    height: min(640px, 168vw);
   }
 
   .media-placeholder p {

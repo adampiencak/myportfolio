@@ -1742,6 +1742,17 @@ body.mobile-nav-open {
   background: #111111;
 }
 
+.work-card__image-wrap--agonist {
+  background: #1c1a20;
+}
+
+.work-card__image-wrap--agonist img {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
 .about-card--experience .about-entry + .about-entry {
   margin-top: 22px;
   padding-top: 22px;
