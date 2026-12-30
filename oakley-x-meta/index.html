@@ -2,119 +2,81 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="../assets/favicon.png" />
     <title>Oakley x Meta | Portfolio</title>
-    <link
-      rel="stylesheet"
-      href="https://api.fontshare.com/v2/css?f[]=satoshi@400&f[]=satoshi@500&display=swap"
-    />
-    <link rel="stylesheet" href="../oakley-x-meta.css" />
+    <meta name="description" content="A concept ad for Meta × Oakley AI glasses, focused on seamless POV recording." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Oakley x Meta | Portfolio" />
+    <meta property="og:description" content="A concept ad for Meta × Oakley AI glasses, focused on seamless POV recording." />
+    <meta property="og:url" content="https://adampiencak.com/oakley-x-meta/" />
+    <meta property="og:image" content="https://adampiencak.com/assets/coverimage-oakley.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="../site.css" />
   </head>
   <body>
-    <main class="oakley-page" data-name="Oakley x Meta" data-node-id="324:1241">
-      <div class="oakley-shell">
-        <header class="oakley-intro" data-node-id="324:1242">
-          <a class="oakley-back" href="/#works" data-node-id="324:1245" aria-label="Back to home">
-            <span class="oakley-back__icon" aria-hidden="true">
-              <img
-                src="../assets/arrow-left.svg"
-                alt=""
-                data-node-id="I324:1246;7758:11047"
-              />
-            </span>
-            <span data-node-id="324:1247">Home</span>
-          </a>
+    <main class="panel">
+      <header>
+        <div class="top">
+          <a class="back" href="/#works"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg> Home</a>
+          <button class="icon-btn top__end" type="button" data-theme-toggle aria-label="Switch theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg></button>
+        </div>
+        <h1 class="case-title">Oakley x Meta</h1>
+        <div class="prose case-intro">
+          <p>A concept ad for Meta × Oakley AI glasses, focused on a single core feature: seamless POV recording. The goal was to visualize how capturing moments could feel when integrated directly into your field of view, without interrupting the experience.</p>
+        </div>
+        <dl class="facts">
+          <dt>Year</dt>
+          <dd>2026</dd>
+          <dt>Category</dt>
+          <dd>Motion Design, AI</dd>
+        </dl>
+      </header>
 
-          <h1 class="oakley-title" data-node-id="324:1243">Oakley x Meta</h1>
-          <p class="oakley-description" data-node-id="324:1244">
-            A concept ad for Meta × Oakley AI glasses, focused on a single core feature: seamless POV recording. The
-            goal was to visualize how capturing moments could feel when integrated directly into your field of view,
-            without interrupting the experience.
-          </p>
-        </header>
+        <figure class="media"><img src="../assets/coverimage-oakley.jpg" alt="Oakley x Meta hero visual" width="1416" height="903" /></figure>
 
-        <section class="oakley-meta" data-node-id="324:1248" aria-label="Project metadata">
-          <div class="oakley-meta__item" data-node-id="324:1249">
-            <p class="oakley-meta__label" data-node-id="324:1250">Year</p>
-            <p class="oakley-meta__value" data-node-id="324:1251">2026</p>
-          </div>
-          <div class="oakley-meta__item oakley-meta__item--wide" data-node-id="324:1252">
-            <p class="oakley-meta__label" data-node-id="324:1253">Category</p>
-            <p class="oakley-meta__value" data-node-id="324:1254">Motion Design, AI</p>
-          </div>
-        </section>
+      <section class="section">
+        <h2>Concept</h2>
+        <div class="prose">
+          <p>The piece highlights a single idea:</p>
+          <p>Recording should feel invisible.</p>
+          <p>Instead of pulling out a phone or camera, moments are captured natively through the glasses.</p>
+        </div>
+        <figure class="media"><img src="../assets/concept-oakley.png" alt="POV recording UI concept" width="1334" height="1430" loading="lazy" /></figure>
+      </section>
 
-        <section class="oakley-hero" data-node-id="324:1255" aria-label="Oakley x Meta showcase">
-          <div class="oakley-hero__image" data-node-id="324:1256">
-            <img src="../assets/coverimage-oakley.jpg" alt="Oakley x Meta hero visual" />
-          </div>
-        </section>
+      <section class="section">
+        <h2>Process</h2>
+        <div class="prose">
+          <p>The workflow combined multiple tools to bring the concept together:</p>
+          <ul>
+            <li>Generated a realistic POV base using image generation with product references (Nano Banana Pro)</li>
+            <li>Animated the scene (Kling AI)</li>
+            <li>Designed the interface system (Figma)</li>
+            <li>Brought everything together through motion to create a cohesive ad (Jitter)</li>
+          </ul>
+        </div>
+        <figure class="media"><img src="../assets/oakley-process.png" alt="Storyboard and generated visual process reference" width="1284" height="1125" loading="lazy" /></figure>
+      </section>
 
-        <section class="oakley-block oakley-block--concept" data-node-id="324:1257">
-          <article class="oakley-copy oakley-copy--concept" data-node-id="324:1258">
-            <h2 class="oakley-copy__title" data-node-id="324:1259">Concept</h2>
-            <ul class="oakley-copy__list" data-node-id="324:1260">
-              <li>The piece highlights a single idea:</li>
-              <li>Recording should feel invisible.</li>
-              <li>Instead of pulling out a phone or camera, moments are captured natively through the glasses.</li>
-            </ul>
-          </article>
-          <div class="oakley-card oakley-card--square oakley-card--concept" data-node-id="324:1261">
-            <img src="../assets/concept-oakley.png" alt="POV recording UI concept" />
-          </div>
-        </section>
+      <section class="section">
+        <h2>Outcome</h2>
+        <div class="prose">
+          <p>A focused motion concept that explores how recording can become a seamless part of real-world experience, embedded directly into how you see, not something you reach for.</p>
+        </div>
+        <figure class="media media--narrow"><video src="../assets/oakleyresult.mp4" width="1080" height="1920" autoplay muted loop playsinline controls preload="metadata" aria-label="Oakley x Meta concept ad"></video></figure>
+      </section>
 
-        <section class="oakley-block oakley-block--process" data-node-id="324:1275">
-          <div class="oakley-card oakley-card--square" data-node-id="324:1281">
-            <img
-              src="../assets/oakley-process.png"
-              alt="Storyboard and generated visual process reference"
-            />
-          </div>
-          <article class="oakley-copy oakley-copy--process" data-node-id="324:1276">
-            <h2 class="oakley-copy__title" data-node-id="324:1277">Process</h2>
-            <p class="oakley-copy__paragraph">
-              The workflow combined multiple tools to bring the concept together:
-            </p>
-            <ol class="oakley-copy__steps" data-node-id="324:1278">
-              <li>
-                Generated a realistic POV base using image generation with product references (<strong>Nano Banana
-                Pro</strong>)
-              </li>
-              <li>Animated the scene (<strong>Kling AI</strong>)</li>
-              <li>Designed the interface system (<strong>Figma</strong>)</li>
-              <li>
-                Brought everything together through motion to create a cohesive ad (<strong>Jitter</strong>)
-              </li>
-            </ol>
-          </article>
-        </section>
-
-        <section class="oakley-block oakley-block--outcome" data-node-id="341:67">
-          <article class="oakley-copy oakley-copy--outcome" data-node-id="324:1269">
-            <h2 class="oakley-copy__title" data-node-id="324:1271">Outcome</h2>
-            <p class="oakley-copy__paragraph" data-node-id="324:1272">
-              A focused motion concept that explores how recording can become a seamless part of real-world
-              experience, embedded directly into how you see, not something you reach for.
-            </p>
-          </article>
-          <div class="oakley-card oakley-card--portrait" data-name="screen1 1" data-node-id="324:1268">
-            <video
-              src="../assets/oakleyresult.mp4"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              aria-label="Oakley x Meta outcome video"
-            ></video>
-          </div>
-        </section>
-      </div>
+      <nav class="next" aria-label="Next project">
+        <span>Next project</span>
+        <a href="../shiftboard/">Shiftboard</a>
+      </nav>
     </main>
-    <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/motion@11.18.2/dist/motion.js"></script>
-    <script src="../oakley-x-meta.js"></script>
+    <script src="../site.js"></script>
   </body>
 </html>
