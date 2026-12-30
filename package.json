@@ -17,8 +17,5 @@
   "bugs": {
     "url": "https://github.com/adampiencak/myportfolio/issues"
   },
-  "homepage": "https://github.com/adampiencak/myportfolio#readme",
-  "dependencies": {
-    "ogl": "^1.0.11"
-  }
+  "homepage": "https://github.com/adampiencak/myportfolio#readme"
 }
