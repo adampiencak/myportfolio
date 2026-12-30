@@ -387,7 +387,7 @@ a.chip:hover span {
   display: grid;
   grid-template-columns: 44px 1fr auto;
   gap: 2px 16px;
-  padding: 20px 0;
+  padding: 16px 0;
   border-top: 1px solid var(--line);
 }
 
@@ -431,11 +431,6 @@ a.chip:hover span {
   line-height: 1.55;
 }
 
-.rows--plain > li {
-  grid-template-columns: 1fr auto;
-  padding: 12px 0;
-}
-
 /* Contact */
 .contact a {
   font-size: 19px;
@@ -458,6 +453,43 @@ dd {
 
 .contact dl {
   margin-top: 20px;
+}
+
+/* Key numbers */
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: var(--fill);
+}
+
+.stats dt {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.stats dd {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.note {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 15px;
 }
 
 /* Case study */
@@ -603,16 +635,16 @@ dd {
     grid-template-columns: 44px 1fr;
   }
 
-  .rows--plain > li {
-    grid-template-columns: 1fr;
-  }
-
   .rows > li > .date {
     grid-column: 2;
   }
 
-  .rows--plain > li > .date {
-    grid-column: 1;
+  .stats div {
+    padding: 16px;
+  }
+
+  .stats dd {
+    font-size: 30px;
   }
 
   .contact dl,
