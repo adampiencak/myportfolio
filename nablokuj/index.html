@@ -10,7 +10,7 @@
     <meta property="og:title" content="Nablokuj | Portfolio" />
     <meta property="og:description" content="Nablokuj is a Slovak daily game: guess the prices of five products from a real store and see how far off your receipt is." />
     <meta property="og:url" content="https://myportfolio-sage-alpha-63.vercel.app/nablokuj/" />
-    <meta property="og:image" content="https://myportfolio-sage-alpha-63.vercel.app/assets/nablokuj-cover.png" />
+    <meta property="og:image" content="https://myportfolio-sage-alpha-63.vercel.app/assets/nablokuj-cover.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <link
       rel="stylesheet"
@@ -38,7 +38,7 @@
               and a receipt at the end shows how far off your total was. Everyone gets the same basket each day.
             </p>
             <p>
-              It is inspired by Costcodle and uses prices and photos from the Tesco online store. It is an unofficial
+              It is inspired by Costcodle and Wordle, and uses prices and photos from the Tesco online store. It is an unofficial
               game with no connection to Tesco.
             </p>
           </div>
@@ -47,15 +47,15 @@
         <section class="case-meta" aria-label="Project details">
           <div class="case-meta__item">
             <p class="case-meta__label">Role</p>
-            <p class="case-meta__value">Creator</p>
+            <p class="case-meta__value">Designer &amp; Developer</p>
           </div>
           <div class="case-meta__item">
-            <p class="case-meta__label">Year</p>
-            <p class="case-meta__value">2026</p>
+            <p class="case-meta__label">Dates</p>
+            <p class="case-meta__value">Launched Nov 2026</p>
           </div>
-          <div class="case-meta__item">
-            <p class="case-meta__label">Platform</p>
-            <p class="case-meta__value">Web</p>
+          <div class="case-meta__item case-meta__item--wide">
+            <p class="case-meta__label">Tools</p>
+            <p class="case-meta__value">Claude Code, JavaScript, Supabase, Vercel</p>
           </div>
           <div class="case-meta__item">
             <p class="case-meta__label">Language</p>
@@ -63,22 +63,22 @@
           </div>
           <div class="case-meta__item">
             <p class="case-meta__label">Play</p>
-            <p class="case-meta__value"><a href="https://www.nablokuj.sk/" target="_blank" rel="noopener noreferrer">nablokuj.sk</a></p>
+            <p class="case-meta__value"><a href="https://nablokuj.sk/" target="_blank" rel="noopener noreferrer">nablokuj.sk</a></p>
           </div>
         </section>
 
         <section class="case-hero" aria-label="Nablokuj cover">
           <div class="case-hero__image case-hero__image--wide">
             <img
-              src="../assets/nablokuj-cover.png"
-              alt="Nablokuj receipt listing the rules: five products, 25 seconds per guess, one basket a day"
+              src="../assets/nablokuj-cover.webp"
+              alt="Three Nablokuj screens in pixel-art style: guessing a price, an exact hit, and the final result"
               width="2400"
               height="1200"
             />
           </div>
         </section>
 
-        <section class="case-block case-block--text">
+        <section class="case-block case-block--text case-block--with-gallery">
           <article class="case-copy">
             <h2 class="case-copy__title">How it works</h2>
             <div class="case-copy__body">
@@ -89,6 +89,49 @@
                 <li>The real price shows after every guess</li>
                 <li>The receipt adds it all up: the lower the percentage, the better</li>
                 <li>Less than 10% off overall is a perfect purchase</li>
+              </ul>
+            </div>
+          </article>
+          <div class="case-gallery" aria-label="Game screens">
+            <p class="case-eyebrow case-gallery__label">Game screens</p>
+            <div class="case-gallery__row">
+              <div class="case-card case-card--portrait">
+                <img src="../assets/nablokuj-guess.webp" alt="Guessing the price of a pack of spaghetti, with a 25-second timer" width="900" height="1948" loading="lazy" />
+              </div>
+              <div class="case-card case-card--portrait">
+                <img src="../assets/nablokuj-reveal.webp" alt="The real price after a guess that was 4.3% off" width="900" height="1948" loading="lazy" />
+              </div>
+              <div class="case-card case-card--portrait">
+                <img src="../assets/nablokuj-exact.webp" alt="A yellow card for a price guessed to the cent" width="900" height="1948" loading="lazy" />
+              </div>
+            </div>
+            <div class="case-gallery__row">
+              <div class="case-card case-card--portrait">
+                <img src="../assets/nablokuj-receipt.webp" alt="The receipt printing out of a cash register, with a stamp on the exact guess" width="900" height="1948" loading="lazy" />
+              </div>
+              <div class="case-card case-card--portrait">
+                <img src="../assets/nablokuj-result.webp" alt="The final result: a perfect purchase, 7.9% off" width="900" height="1948" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-block case-block--text">
+          <article class="case-copy">
+            <h2 class="case-copy__title">What was built</h2>
+            <div class="case-copy__body">
+              <p>
+                Everything points back to the shop: a pixel-art look, price tags for guesses, and a cash register that
+                prints your receipt item by item.
+              </p>
+              <ul class="case-copy__list">
+                <li>353 grocery products, each with a photo and a regular shelf price</li>
+                <li>Kozmetika, a second daily game with drugstore products</li>
+                <li>Stamps, confetti, and sound for an exact hit or a perfect purchase</li>
+                <li>A comparison with everyone else who played that day</li>
+                <li>A results image sized for Instagram Stories</li>
+                <li>An archive of past baskets that stays out of the statistics</li>
+                <li>A sky where each supporter’s name floats by on a balloon</li>
               </ul>
             </div>
           </article>
@@ -126,7 +169,7 @@
                 <li>375 people on the site at once at the peak</li>
                 <li>3,817 perfect purchases</li>
               </ul>
-              <p>Play today’s basket at <a href="https://www.nablokuj.sk/" target="_blank" rel="noopener noreferrer">nablokuj.sk</a>.</p>
+              <p>Play today’s basket at <a href="https://nablokuj.sk/" target="_blank" rel="noopener noreferrer">nablokuj.sk</a>.</p>
             </div>
           </article>
         </section>

@@ -1823,7 +1823,7 @@ body.mobile-nav-open {
 
 .work-card--wide .work-card__image-wrap--lead {
   aspect-ratio: 21 / 9;
-  background: #1f9ed8;
+  background: #bfe3f5;
 }
 
 @media (max-width: 1511px) {
