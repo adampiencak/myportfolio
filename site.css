@@ -614,6 +614,14 @@ dd {
     gap: 12px;
   }
 
+  .actions {
+    gap: 8px;
+  }
+
+  .actions .btn {
+    padding: 0 14px;
+  }
+
   .status {
     font-size: 14px;
   }
