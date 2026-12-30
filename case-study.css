@@ -339,6 +339,22 @@ body {
   flex: 0 1 auto;
 }
 
+.case-hero .case-hero__image--wide {
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
+.case-card--wide {
+  width: 100%;
+  max-width: 1148px;
+  margin: 0 auto;
+}
+
+.case-card--wide img {
+  position: static;
+  height: auto;
+}
+
 .case-outcome {
   padding: var(--case-section-gap) 0 0;
 }

@@ -13,6 +13,7 @@ const setupLiveTime = () => {
     hour: "2-digit",
     minute: "2-digit",
     hour12: false,
+    timeZone: "Europe/Bratislava",
   });
 
   const updateTime = () => {
@@ -210,6 +211,7 @@ if (!prefersReducedMotion && typeof window.Lenis !== "undefined") {
     wheelMultiplier: 0.95,
     touchMultiplier: 1.05,
     lerp: 0.14,
+    anchors: true,
   });
 
   const raf = (time) => {
