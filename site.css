@@ -396,20 +396,11 @@ a.chip:hover span {
   padding-top: 4px;
 }
 
-.rows img,
-.tile {
+.rows img {
   grid-row: 1 / span 3;
   width: 44px;
   height: 44px;
   border-radius: 12px;
-}
-
-.tile {
-  display: grid;
-  place-items: center;
-  background: var(--fill);
-  color: var(--ink);
-  font-weight: 500;
 }
 
 .rows h3 {
